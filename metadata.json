@@ -1,0 +1,6 @@
+{
+  "name": "AI-Based Study Planner",
+  "description": "Personalized college study planner that turns student weaknesses, availability, and exam deadlines into an editable weekly revision timetable.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
